@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-02",
-  "note": "Moko-managed block list for MokoTube Adblock (domains; subdomains included). v2: domain rules from AdGuard Japanese filter + Japanese filter Plus. v3: popunder/pop ad networks added by Moko (PopAds, PopCash, PropellerAds, Adsterra, ExoClick family, Monetag, etc.).",
+  "note": "Moko-managed block list for MokoTube Adblock (domains; subdomains included). v2: AdGuard Japanese filter + Japanese filter Plus domain rules. v3: popunder/pop ad networks. v4: domains reported from mangaraw.ai on the user's phone (alzabzvumas.in, holahupa.com, kinklux.com, campfirecroutondecorator.com).",
   "sources": [
     "https://filters.adtidy.org/extension/chromium/filters/7.txt",
     "https://yuki2718.github.io/adblock2/japanese/jpf-plus.txt"
@@ -136,6 +136,7 @@
     "aimg.fc2.com",
     "ak.impact-ad.jp",
     "ala.durasite.net",
+    "alzabzvumas.in",
     "amaprop.net",
     "amawidget.yutbr.com",
     "amazon-adsystem.com",
@@ -176,6 +177,7 @@
     "bn.dxlive.com",
     "boost-next.co.jp",
     "bra.almado.jp",
+    "campfirecroutondecorator.com",
     "candy-network.com",
     "caprofitx.com",
     "carrier202205.tokyo",
@@ -273,6 +275,7 @@
     "hitgraph.jp",
     "hmshanyin.com",
     "hogei.info",
+    "holahupa.com",
     "hotjar.com",
     "hyadain.com",
     "i-mobile.co.jp",
@@ -310,6 +313,7 @@
     "kakaku.k-img.com",
     "kaomanko.axesslove.com",
     "kdrvs.online",
+    "kinklux.com",
     "kok.eroterest.net",
     "koukoku.red",
     "ladsp.jp",
