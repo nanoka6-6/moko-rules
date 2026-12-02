@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-02",
-  "note": "Moko-managed block list for MokoTube Adblock (domains; subdomains included). v2: AdGuard Japanese filter + Japanese filter Plus. v3: pop ad networks. v4: mangaraw report #1. v5: mangaraw report #2 - rotated throwaway domain pkonpokhea.in.",
+  "note": "Moko-managed block list for MokoTube Adblock (domains; subdomains included). v2: AdGuard Japanese filter + Japanese filter Plus. v3: pop ad networks. v4/v5: mangaraw reports (incl. rotated throwaway domains). v6: epidermispushupvariable.com (mangaraw, rotated) + eizzih.com (ad creatives seen on stripchat).",
   "sources": [
     "https://filters.adtidy.org/extension/chromium/filters/7.txt",
     "https://yuki2718.github.io/adblock2/japanese/jpf-plus.txt"
@@ -222,8 +222,10 @@
     "ee.nukido.net",
     "effulgent-stroopwafel-efb9ce.netlify.app",
     "eisys-bcs.jp",
+    "eizzih.com",
     "enhance.co.jp",
     "enmusubimail000.com",
+    "epidermispushupvariable.com",
     "ero-mangacafe.com",
     "erogazopple.com",
     "evadav.com",
